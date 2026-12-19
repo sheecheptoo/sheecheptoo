@@ -1,6 +1,6 @@
 ### Hi there, I'm Cheptoo Sheila 👋
 
-**Aspiring AI & Forward Deployed Engineer** focused on building reliable Python backends, fast APIs, and practical LLM-powered applications.
+**AI & Forward Deployed Engineer** focused on building reliable Python backends, fast APIs, and practical LLM-powered applications.
 
 ---
 
@@ -13,7 +13,7 @@
 
 ### 🛠️ Tech Stack & Tools
 
-[![My Skills](https://skillicons.dev)](https://skillicons.dev)
+![My Skills](https://skillicons.dev/icons?i=py,fastapi,postgres,docker,git,github,vscode)
 
 - **Languages:** Python, SQL
 - **Backend & Validation:** FastAPI, Pydantic, AsyncIO
@@ -23,7 +23,5 @@
 ---
 
 ### 📫 Connect With Me
-- **LinkedIn:** [linkedin.com/in/cheptoo-sheila](https://www.linkedin.com/in/cheptoo-sheila/)
+- **LinkedIn:** [Cheptoo Sheila](https://linkedin.com/in/cheptoo-sheila/)
 - **Email:** sheecheptoo@gmail.com
-
-
